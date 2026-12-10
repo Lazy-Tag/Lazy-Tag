@@ -2,8 +2,8 @@
 
 ### Hi, there's LazyTag 👋
 
-🎓 Undergraduate student at the School of Information, Renmin University of China (RUC)  
-📚 Research interests: networked systems, QUIC/MPQUIC, video streaming, and high-performance networking
+🎓 Master's student at the School of Information, Renmin University of China (RUC).
+📚 Research interests: networked systems, multipath transmission and short-video streaming.
 
 ### Contact Me
 📮 Email: hbw.lazytag@gmail.com
