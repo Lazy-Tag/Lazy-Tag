@@ -5,7 +5,10 @@
 🎓 Master's student at the School of Information, Renmin University of China (RUC).
 📚 Research interests: networked systems, multipath transmission and short-video streaming.
 
-For Amphi (NSDI ’27), I developed [XPlayer](https://github.com/litonglab/XPlayer), a short-video player that streams over both Wi-Fi and cellular networks. When a viewer swipes, XPlayer shifts bandwidth to the next video to keep playback smooth.
+### Publications
+
+**Amphi: Resilient Short-Video Streaming Against Swipes and Network Uncertainty**<br>
+NSDI ’27 · [XPlayer](https://github.com/litonglab/XPlayer) · [Dataset](https://github.com/litonglab/short-video_streaming_trace_set)
 
 ### Contact Me
 📮 Email: hbw.lazytag@gmail.com
